@@ -1,9 +1,9 @@
 ### Contributors
 
-- Daniel F.
+* **Samarth P.**
 
-- Molly L.
+* Daniel F.
 
-- Omar C.
+* Omar C.
 
-- Samarth P.
+* Molly L.
