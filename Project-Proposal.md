@@ -29,10 +29,20 @@ However, the main focus of our project is to offer bonus storage features that s
     - Storage platforms do not offer **any** way to get updates when files are added or removed, so repeating the file tree operation on an interval would normally be the only way to implement this
         - Cloud databases usually offer ways to subscribe to changes, we can add this functionality at little to no cost
 
-## Why is it needed?
-
 ## Sub Systems
 
 ## Milestones
 
 ## Team Management
+
+We will be using GitHub extensively for our project management.
+- Actions
+    - We will use Actions to automate testing and enforce code conventions on all pushes
+- Issues
+    - Issues represent atomic units of work that need to be done. They are atomic in the sense that they will be hard for multiple people to work on the same issue at the same time and in the sense that an issue as a whole offers a discrete increase in functionality whereas a partially completed issue does not offer much at all.
+- Labels
+    - All issues are labeled to give a sense of what technologies the issue deals with. This will help members find Issues based on what they are familiar with or what they want to learn.
+- Milestones
+    - While atomic, there is fact a relative order some issues should be completed in. Milestones helps us track which Issues are interdependent, as well as give an overall deadline for these Issue groups.
+- Projects
+    - Projects gives us a similar view as Milestones, but in a more detailed grid view where we can see the precise status (completed, reviewed, etc.) of each issue
