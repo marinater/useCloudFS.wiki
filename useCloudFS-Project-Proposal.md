@@ -1,26 +1,26 @@
-Hello! We are proud to outline below our intentions behind useCloudFS, a React.js hook that will allow developers to add any cloud platform to their app in one line. This project is completely new, but our intentions are to publish a relatively final version of this project to NPM by the end of the semester. Keep this in mind as you read on, as we have set our goals to fit this timeline.
+Hello! We are proud to introduce useCloudFS, a React.js hook that will allow developers to add any cloud platform to their app in one line. Our team intends to publish a final version of the useCloudFS hook to NPM by the end of the semester. We have established our goals to fit this timeline.
 
-## Why is it needed? (Preface)
+## Problem Statement
 
-At the moment, there are many different cloud platforms available to web developers, all offering the same core set of functionality. In no particular order:
+There are various cloud platforms available to web developers and they all offer the same core set of functionality. Some example features that cloud platforms offer:
 
 - storage
 - database
 - authentication
 - hosting
 
-Unfortunately, each platform has their own set of APIs, causing developers to unnecessarily tie themselves to their cloud provider.
+Unfortunately, each platform has its own set of APIs and this causes developers to unnecessarily tie themselves to their cloud provider.
 
 ## What will useCloudFS do?
 
-The immediate advantage of useCloudFS is that it gives a platform agnostic way to use cloud storage. This means switching cloud platforms requires very few changes to the front end code.
+The immediate advantage of using useCloudFS is that it offers platform-agnostic features for accessing cloud storage. We also decreased the time and effort it takes for users to modify their front end code when switching cloud platforms. 
 
-However, the main focus of our project is to offer bonus storage features that storage APIs alone cannot offer. In particular:
+The main goal of our project is to offer unique storage features that existing storage APIs do not offer. The useCloudFS features include:
 
 - Dynamic, arbitrary depth, folder nesting
-    - Storage platforms use data structures that don't support empty folders
-    - Sometimes have an impractically low folder nesting limit
-    - We will overcome this by using the bundled database to store folder structure in a flattened format
+    - Storage platforms use data structures that do not support empty folders
+    - impractically low folder nesting limit
+    - Using the bundled database to store folder structure in a flattened format
 - Folder + File querying
     - Since folder structure is saved to the database, we can offer powerful folder / file search queries
 - Folder level read / write access control
