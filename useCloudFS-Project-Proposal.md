@@ -2,7 +2,9 @@ Hello! We are proud to introduce useCloudFS, a React.js hook that will allow dev
 
 ## Problem Statement
 
-There are various cloud platforms available to web developers and they all offer the same core set of functionality. Some example features that cloud platforms offer:
+There are various cloud platforms available to web developers and they all offer the same core set of functionality. 
+
+Some example features that cloud platforms offer:
 
 - storage
 - database
@@ -17,15 +19,14 @@ The immediate advantage of using useCloudFS is that it offers platform-agnostic 
 
 The main goal of our project is to offer unique storage features that existing storage APIs do not offer. The useCloudFS features include:
 
-- Dynamic, arbitrary depth, folder nesting
-    - Storage platforms use data structures that do not support empty folders
-    - impractically low folder nesting limit
-    - Using the bundled database to store folder structure in a flattened format
-- Folder + File querying
-    - Since folder structure is saved to the database, we can offer powerful folder / file search queries
-- Folder level read / write access control
-    - Storage APIs have several ways to implement read / write permissions, but significant implementation is needed to create an intuitive read / write protected file system
-- File tree view with realtime updates
+1. Dynamic, Arbitrary Depth, Folder Nesting
+    - Use the bundled database to store folder structure in a flattened format
+    - Storage platforms use data structures that do not support empty folders and existing platforms have a low folder nesting limit   
+2. Folder and File Querying
+    - Since folder structure is saved to the database, we offer powerful folder/file search queries
+3. Folder Level Read/Write Access Control
+    - Storage APIs have several ways to implement read/write permissions, but significant implementation is needed to create an intuitive read/write protected file system
+4. File Tree View with Realtime Updates
     - Creating a file tree view requires many read operations, which are more expensive with Storage pricing than with Database pricing
         - Since we use a database to support folder structure, we can generate these file trees for cheaper in the long run
     - Storage platforms do not offer **any** way to get updates when files are added or removed, so repeating the file tree operation on an interval would normally be the only way to implement this
@@ -36,7 +37,7 @@ The main goal of our project is to offer unique storage features that existing s
 | Sub Project    | Details                                                      |
 | -------------- | ------------------------------------------------------------ |
 | Security Rules | Work related to writing security configurations for each cloud platform |
-| Features       | Work related to the client side React code                   |
+| Features       | Work related to the client-side React code                   |
 | Examples       | Work related to showcasing our hook in use                   |
 | Publishing     | Work related to packaging our project for NPM                |
 
@@ -46,7 +47,7 @@ The main goal of our project is to offer unique storage features that existing s
 | ----- | ---------------------- | ------------------------------------------------------------ |
 | 09/22 | Project Proposal       | Finalize members, goals, and timeline                        |
 | 09/22 | Repository Structuring | Create first push that contains all the boilerplate folder structure, testing framework, and configure GitHub CI/CD testing<br />Also create starter Issues, Milestones, Labels, and organize Issues into Projects |
-| 10/09 | Storage Rules          | Write configurations for Firebase and Amplify that enforce folder level read / write access control<br />Configurations should be efficient, yet portable so they can easily be added to projects |
+| 10/09 | Storage Rules          | Write configurations for Firebase and Amplify that enforce folder level read/write access control<br />Configurations should be efficient, yet portable so they can easily be added to projects |
 | 10/09 | Controller Interfaces  | Implement the same basic operations for the Firebase and Amplify controllers. These controllers provide a uniform interface the useCloudFS hook can use to talk to a generic cloud platform |
 | 10/23 | Security Rule Testing  | Create automated tests to ensure our security configurations correctly enforce the expected read / write access behavior |
 | 10/23 | useCloudFS Hook        | Implement the useCloudFS hook by using operations provided by a generic controller interface |
