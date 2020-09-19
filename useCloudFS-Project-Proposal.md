@@ -6,10 +6,10 @@ There are various cloud platforms available to web developers and they all offer
 
 Some example features that cloud platforms offer:
 
-- storage
-- database
-- authentication
-- hosting
+- Storage
+- Database
+- Authentication
+- Hosting
 
 Unfortunately, each platform has its own set of APIs and this causes developers to unnecessarily tie themselves to their cloud provider.
 
@@ -17,20 +17,22 @@ Unfortunately, each platform has its own set of APIs and this causes developers 
 
 The immediate advantage of using useCloudFS is that it offers platform-agnostic features for accessing cloud storage. We also decreased the time and effort it takes for users to modify their front end code when switching cloud platforms. 
 
-The main goal of our project is to offer unique storage features that existing storage APIs do not offer. The useCloudFS features include:
+The main goal of our project is to offer unique storage features that existing storage APIs do not offer. 
+
+The useCloudFS features include:
 
 1. Dynamic, Arbitrary Depth, Folder Nesting
-    - Use the bundled database to store folder structure in a flattened format
-    - Storage platforms use data structures that do not support empty folders and existing platforms have a low folder nesting limit   
+    - Existing storage platforms do not support empty folders and serve lesser folders for nesting   
+    - We used a bundled database to store folder structure in a flattened format
 2. Folder and File Querying
-    - Since folder structure is saved to the database, we offer powerful folder/file search queries
+    - Folder structure is saved to the database and we offer powerful folder/file search queries
 3. Folder Level Read/Write Access Control
-    - Storage APIs have several ways to implement read/write permissions, but significant implementation is needed to create an intuitive read/write protected file system
+    - Storage APIs implements read/write permissions with potential improvements in creating an intuitive read/write-protected file system
 4. File Tree View with Realtime Updates
-    - Creating a file tree view requires many read operations, which are more expensive with Storage pricing than with Database pricing
-        - Since we use a database to support folder structure, we can generate these file trees for cheaper in the long run
+    - Creating a file tree view requires many read operations, which are more expensive with storage pricing than with database pricing
+        - Since we use a database to support folder structure, we can generate these file trees at a cheaper cost in the long run
     - Storage platforms do not offer **any** way to get updates when files are added or removed, so repeating the file tree operation on an interval would normally be the only way to implement this
-        - Cloud databases usually offer ways to subscribe to changes, we can add this functionality at little to no cost
+        - We can potentially offer the functionality for users to subscribe to changes occurring in the cloud database
 
 ## Sub Projects
 
