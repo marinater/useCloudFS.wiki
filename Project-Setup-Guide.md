@@ -1,5 +1,7 @@
 # Repo Setup Guide
 
+
+
 ## Repo Folder Structure Overview
 
 Looking at the source, you should see a folder structure that looks similar to the image below. There are a lot of files here, so this section gives some insight into what each file is for and hopes to demystify the magic behind our write, test, commit workflow
@@ -97,7 +99,7 @@ Looking at the source, you should see a folder structure that looks similar to t
     - You should see a red underline show in the editor stating the ES Lint detected an error
     - If this doesn't show up, you can check ESLint extension settings by opening the Settings UI with `ctrl + ,`, finding the `Extensions` tab in the side bar, and then scrolling to `ESLint`
 
-### Write, Test, Deploy
+### Write 📝, Test ✅, Deploy 🚩
 
 - All `useCloudFS` package code and tests will be written in the `src` folder
 - All example code will be written in the `demo` folder
