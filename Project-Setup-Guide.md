@@ -4,8 +4,6 @@
 
 Looking at the source, you should see a folder structure that looks similar to the image below. There are a lot of files here, so this section gives some insight into what each file is for and hopes to demystify the magic behind our write, test, commit workflow
 
-![image-20200919224532767](C:%5CUsers%5CSamarth%5CAppData%5CRoaming%5CTypora%5Ctypora-user-images%5Cimage-20200919224532767.png)
-
 - `.github/workflows`
     - These files define the [Github Actions](https://github.com/marinater/useCloudFS/actions) you see configured for our project
     - At the moment there is only `validate.yml`, which is currently set up to automatically run ESLint (a style checker) and run any tests that we've written
