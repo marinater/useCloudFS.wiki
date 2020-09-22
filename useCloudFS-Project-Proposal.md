@@ -11,11 +11,11 @@ Some example features that cloud platforms offer:
 - Authentication
 - Hosting
 
-Unfortunately, each platform has its own set of APIs and this causes developers to unnecessarily tie themselves to their cloud provider.
+Unfortunately, each platform has its own set of APIs, which causes developers to unnecessarily tie themselves to their cloud provider.
 
 ## What will useCloudFS do?
 
-The immediate advantage of using useCloudFS is that it offers platform-agnostic features for accessing cloud storage. We also decreased the time and effort it takes for users to modify their front end code when switching cloud platforms. 
+The immediate advantage of using useCloudFS is that it will offer platform-agnostic features for accessing cloud storage. We also decreased the time and effort it takes for users to modify their front end code when switching cloud platforms. 
 
 The main goal of our project is to offer unique storage features that existing storage APIs do not offer. 
 
